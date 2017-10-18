@@ -2,7 +2,7 @@ _Technologies acceptées : Framework Symfony2 ou 3, Doctrine, MySQL/MariaDB_
 
 _Technologies recommandées : PHP5 ou 7._
 
-Récupérer dynamiquement la liste des 100 premiers résultats de la catégorie Animaux en RhôneAlpes
+Récupérer dynamiquement la liste des 100 premiers résultats de la catégorie "Animaux" en "Rhône-Alpes"
 sur leboncoin.fr, avec les informations suivantes : titre, lieu, prix. Affichage "brut" (shell) ou page html simple.
 
 Stocker cette liste dans une base de données et les mapper via un ORM.
@@ -12,7 +12,6 @@ Depuis cette base de données :
  * Permet une recherche par titre.
  * Permettre de filtrer par prix minimum & maximum.
 Utiliser la gestion des formulaires proposés par Symfony.
-
 
 A partir de ce qui a été fait précédemment, développer une interface html user-friendly permettant
 d'exploiter les différentes données.
