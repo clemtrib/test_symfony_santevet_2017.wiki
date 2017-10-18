@@ -6,11 +6,11 @@ sur leboncoin.fr, avec les informations suivantes : titre, lieu, prix
 Affichage "brut" (shell) ou page html simple
 **Faire un commit**
 3) Stocker cette liste dans une base de données et les mapper via un ORM.
-Faire un commit
+**Faire un commit**
 4) Depuis cette base de données
- a. Afficher cette liste par ordre de prix, avec ceux sans tarif spécifié à la fin
- b. Permet une recherche par titre
- c. Permettre de filtrer par prix minimum & maximum
+ * Afficher cette liste par ordre de prix, avec ceux sans tarif spécifié à la fin
+ * Permet une recherche par titre
+ * Permettre de filtrer par prix minimum & maximum
 Utiliser la gestion des formulaires proposés par Symfony
 **Faire un commit**
 5) A partir de ce qui a été fait précédemment, développer une interface html user-friendly permettant
